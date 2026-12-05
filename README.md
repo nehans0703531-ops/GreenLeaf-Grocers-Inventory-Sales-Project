@@ -13,8 +13,12 @@ The system provides a centralized platform for managing grocery products, monito
 It aims to reduce manual work, improve inventory accuracy, and support efficient business operations.
 
 ---
-RoleUsernamePasswordPermissionsAdminadminadmin123Full access (Dashboard, Inventory CRUD, CSV Import/Export, Billing, Reports)Cashiercashiercashier123POS Billing & Receipt Printing/Download only
-## ✨ Features
+### 🔐 Login Details
+
+| Role | Username | Password |
+|---|---|---|
+| Admin | `admin` | `admin123` |
+| Cashier | `cashier` | `cashier123` |## ✨ Features
 
 - **Inventory Management:** Add, update, view, and manage grocery products.
 - **Product Management:** Maintain product details and pricing information.
